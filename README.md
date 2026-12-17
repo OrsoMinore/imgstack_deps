@@ -22,6 +22,8 @@ This brings in:
 - [`opencv-python-headless`](https://github.com/opencv/opencv-python)
 - [`matplotlib`](https://matplotlib.org/)
 - [`torch`](https://pytorch.org/) / [`torchvision`](https://pytorch.org/vision/stable/index.html)
+- [`networkx`](https://networkx.org/)
+- [`lxml`](https://lxml.de/)
 
 `pip install imgstack-deps` on Linux/Windows pulls PyTorch's default PyPI wheel,
 which bundles CUDA support out of the box (no extra index needed) — `torch.cuda.is_available()`
