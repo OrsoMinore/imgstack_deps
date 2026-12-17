@@ -40,7 +40,9 @@ dependencies = [
     "pydantic>=2.12",
     "typer>=0.9",
     "injector>=0.20",
-    "grpcio>=1.75.1"
+    "grpcio>=1.75.1",
+    "networkx>=3.5",
+    "lxml>=6.0.1",
 ]
 
 [project.optional-dependencies]

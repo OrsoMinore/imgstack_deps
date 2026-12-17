@@ -6,6 +6,6 @@ new projects can start with a single dependency instead of hand-picking one
 by one.
 """
 
-__version__ = "0.3.0"
+__version__ = "0.4.0"
 
 __all__ = ["__version__"]

@@ -20,5 +20,7 @@ def test_curated_dependencies_are_importable():
         "matplotlib",
         "torch",
         "torchvision",
+        "networkx",
+        "lxml",
     ):
         import_module(module_name)
